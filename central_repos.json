@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-16T18:42:57Z",
+  "updatedAt": "2026-11-29T10:05:02Z",
   "repos": [
     {
       "id": "1",
@@ -82,7 +82,7 @@
     {
       "id": "8",
       "name": "BİGBULL CLOUDSTREAM",
-      "url": "https:\/\/raw.githubusercontent.com\/F0Rextasy\/bigbullapp-cs\/master\/repo.json",
+      "url": "https:\/\/repo.bigbullapp.com\/repo.json",
       "code": "",
       "category": "TURKÇE CLOUDSTREAM",
       "stars": 0,
