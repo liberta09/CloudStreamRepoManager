@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:05:02Z",
+  "updatedAt": "2026-11-29T10:05:31Z",
   "repos": [
     {
       "id": "1",
@@ -71,7 +71,7 @@
     {
       "id": "7",
       "name": "BİGBULL NUVİO",
-      "url": "https:\/\/raw.githubusercontent.com\/F0Rextasy\/bigbullapp-cs\/master\/nuvio\/manifest.json",
+      "url": "https:\/\/repo.bigbullapp.com\/nuvio\/manifest.json",
       "code": "",
       "category": "NUVİO PLUGİN",
       "stars": 0,
