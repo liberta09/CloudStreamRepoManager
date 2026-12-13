@@ -1,9 +1,432 @@
 {
   "name": "Repo Pluginleri",
-  "version": "2026.12.13.0818",
-  "description": "Repo Manager ortak Nuvio plugin paketi (17 repo, 3810 plugin)",
+  "version": "2026.12.13.0819",
+  "description": "Repo Manager ortak Nuvio plugin paketi (18 repo, 3828 plugin)",
   "author": "liberta09",
   "scrapers": [
+    {
+      "id": "re-cox__belgeselx",
+      "name": "BelgeselX",
+      "description": "Türkçe belgesel dizileri",
+      "version": "1.5.1",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/belgeselx.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=belgeselx.com&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__dizikorea",
+      "name": "DiziKorea",
+      "description": "Türkçe altyazılı Asya dizileri ve filmleri",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/dizikorea.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=dizikorea3.com&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__dizipal",
+      "name": "DiziPal",
+      "description": "DiziPal - Otomatik domain takipli Türkçe dizi ve film kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/dizipal.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=dizipal2165.com&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__hdfilmcehennemi",
+      "name": "HDFilmCehennemi",
+      "description": "HDFilmCehennemi - Otomatik domain takipli Türkçe film ve dizi kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=www.hdfilmcehennemi.nl&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__dizibox",
+      "name": "DiziBox",
+      "description": "DiziBox - Otomatik domain takipli yabancı dizi kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/dizibox.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=www.dizibox.live&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__dizilla",
+      "name": "Dizilla",
+      "description": "Dizilla - Otomatik domain takipli yabancı dizi kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/dizilla.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=dizilla.la&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__diziyou",
+      "name": "DiziYou",
+      "description": "DiziYou - Otomatik domain takipli Türkçe altyazılı ve dublajlı dizi kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/diziyou.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=www.diziyou.love&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__sezonlukdizi",
+      "name": "SezonlukDizi",
+      "description": "SezonlukDizi - Otomatik domain takipli yabancı dizi kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/sezonlukdizi.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=sezonlukdizi.cc&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__filmmodu",
+      "name": "FilmModu",
+      "description": "FilmModu - Otomatik domain takipli Türkçe dublaj ve altyazılı film kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/filmmodu.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=filmmodu.icu&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__dizimom",
+      "name": "DiziMom",
+      "description": "DiziMom - Otomatik domain takipli Türkçe dizi ve film kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/dizimom.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=ddizimom.icu&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__fullhdfilmizlesene",
+      "name": "FullHDFilmizlesene",
+      "description": "FullHDFilmizlesene - Otomatik domain takipli Türkçe film kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/fullhdfilmizlesene.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=www.fullhdfilmizlesene.now&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__filmmakinesi",
+      "name": "FilmMakinesi",
+      "description": "FilmMakinesi - Otomatik domain takipli HD film kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/filmmakinesi.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=filmmakinesi.co&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__webteizle",
+      "name": "WebteIzle",
+      "description": "WebteIzle - Otomatik domain takipli Türkçe dublaj ve altyazılı film kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/webteizle.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=webteizle.info&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__selcukflix",
+      "name": "SelcukFlix",
+      "description": "SelcukFlix - Otomatik domain takipli Türkçe dizi ve film kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/selcukflix.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=selcukflix.app&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__setfilmizle",
+      "name": "SetFilmIzle",
+      "description": "SetFilmIzle - Otomatik domain takipli Türkçe film ve dizi kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/setfilmizle.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=www.setfilmizle.ltd&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__dizibal",
+      "name": "DiziBal",
+      "description": "Türkçe dizi ve film",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/dizibal.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=dizibal.org&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__jetfilmizle",
+      "name": "JetFilmizle",
+      "description": "Deneysel: player API HTTP 403 veriyor; varsayılan kapalı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/jetfilmizle.js",
+      "enabled": false,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=jetfilmizle.app&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "re-cox__kultfilmler",
+      "name": "KultFilmler",
+      "description": "Kült film ve dizi",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https:\/\/raw.githubusercontent.com\/re-cox\/cloudstream-dizi-repo\/main\/nuvio\/providers\/kultfilmler.js",
+      "enabled": true,
+      "logo": "https:\/\/www.google.com\/s2\/favicons?domain=kultfilmler.net&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
     {
       "id": "mhr-1453__animecix",
       "name": "AnimeciX",
